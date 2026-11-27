@@ -4,6 +4,7 @@
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![OpenCV 4.x](https://img.shields.io/badge/OpenCV-4.x-5C3EE8?logo=opencv&logoColor=white)](https://opencv.org/)
 [![Ultralytics YOLOv8](https://img.shields.io/badge/YOLO-v8n-00FFFF)](https://docs.ultralytics.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Live Application:** https://smart-surveillance-and-object-detection-system-64.streamlit.app/
 
@@ -230,3 +231,9 @@ This repository is configured for zero-friction deployment on **Streamlit Commun
 - [`pyproject.toml`](pyproject.toml) declares all Python dependencies (`opencv-python<5`, `ultralytics`, `pytesseract`, `scikit-learn`, `matplotlib`, `streamlit`).
 - [`packages.txt`](packages.txt) provisions required Debian system libraries (`libgl1`, `libglib2.0-0` for OpenCV and `tesseract-ocr` for live OCR).
 - **Live URL:** https://smart-surveillance-and-object-detection-system-64.streamlit.app/
+
+---
+
+## License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
